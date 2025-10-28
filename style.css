@@ -1,0 +1,306 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1{
+    font-family: "Playfair" , sans-serif;
+}
+
+.container{
+    position: relative;
+}
+
+
+.d-flex-col{
+   background-color: black;
+   color: white;
+   border-radius: 25px;
+}
+
+
+
+    
+
+.ccd h1{
+    margin-top: 25vh;
+}
+
+.new{
+    margin-top: 10vh;
+    height: 180px;
+    width: 180px;
+    border: 1px solid black;
+    background-color: #FAEBD7;
+}
+
+.new p{
+    font-size: 6px;
+    text-align: center;
+    margin-top: 10vh;
+}
+
+.new h1{
+    font-size: 30px;
+    margin-top: 10vh;
+}
+
+.new h2{
+  font-size: 35px;
+  margin-top: -4vh;
+}
+
+.new h3{
+    font-size: 25px;
+    margin-top: 10vh;
+}
+
+.new h4{
+    font-size: 25px;
+    margin-top: 6vh;
+}
+
+
+
+.txt{
+    position: relative;
+}
+
+.txt h2{
+    font-size: 200px;
+    margin-top: 20vh;
+
+}
+
+.txt h3{
+    font-size: 200px;
+
+}
+
+.center{
+    height: 250px;
+    width: 1200px;
+    border: 1px solid black;
+    margin-left: -3vw;
+    margin-top: -55vh;
+    background-color: #FAEBD7;
+}
+
+.spn span{
+    margin-left: 16vw;
+}
+
+.paragraph p{
+    margin-left: 11vw;
+}
+
+
+.btnn p{
+    border: 1px solid black;
+    width: 90px;
+    margin-left: 40vw;
+    margin-top: 20vh;
+}
+
+.heading h1{
+    margin-left: 31vw;
+}
+
+.heading p{
+    margin-left: 23vw;
+}
+
+.heading span{
+    margin-left: 10vw;
+}
+
+.card{
+    width: 500px;
+    height: 350px;
+    background: #2E8B57;
+}
+
+.card img{
+    width: 40px;
+    height: 40px;
+    margin-left: 2vw;
+    margin-top: 3vh;   
+}
+
+.card h6{
+    margin-left: 10vw;
+    margin-top: -6vh;
+}
+
+.card p{
+    margin-left: 10vw;
+    margin-top: -1vh;
+}
+
+body{
+    background-color: #FAEBD7;
+}
+
+.card-body p{
+   margin-left: -4px;
+}
+
+.strate h1{
+   margin-left: 31vw;
+   margin-top: 10vh;
+}
+
+.strate span{
+    margin-left: 3vw;
+}
+
+.line hr{
+    width: 40vw;
+    margin-top: 15vh;
+}
+
+.power h1{
+    margin-left: 31vw;
+    margin-top: 20vh;
+}
+
+.power span{
+    margin-left: -7vw;
+}
+
+.circle img{
+    margin-left: 60vw;
+}
+
+.get h2{
+    font-size: 150px;
+    margin-top: 20vh;
+
+}
+
+.set h3{
+    margin-left: 6vw;
+}
+
+.setting h3{
+    margin-left: 15vw;
+}
+
+.left p{
+    margin-left: 6vw;
+}
+
+.right p{
+    margin-left: 3vw;
+}
+
+.input input{
+    display: flex;
+    padding: 8px 8px;
+    width: 270px;
+    margin-left: 6vw;
+    border-radius: 20px;
+}
+
+.input button{
+    display: flex;
+    padding: 8px 8px;
+    border-radius: 20px;
+    margin-left: 258px;
+    margin-top: -43px;
+    background-color: #FAEBD7;
+
+}
+
+.bond h3{
+    text-align: center;
+    margin-top: 30vh;
+}
+
+.head h1{
+    position: relative;
+    margin-top: 35vh;
+    font-size: 60px;
+}
+
+.head span{
+    margin-left: 9vw;
+}
+
+.head-img img{
+    width: 350px;
+    margin-top: 27vh;
+    margin-left: -30vw;
+}
+
+.back-img img{
+    width: 350px;
+    margin-top: -20vh;
+    margin-left: 10vw;
+}
+
+.start-img img{
+    margin-left: -8vw;
+    margin-top: -8vh;
+}
+
+.us h1{
+    margin-top: 25vh;
+}
+
+.contact-txt p{
+    margin-top: 2vh;
+}
+
+.contact-txt input{
+    padding: 8px 8px;
+    width:54vw;
+    border-radius: 10px;
+    border: none;
+}
+
+.contact-tvt p{
+    margin-top: 2vh;
+}
+
+.contact-tvt input{
+    padding: 15px 8px;
+    width:54vw;
+    border-radius: 10px;
+    border: none;
+}
+
+.contact-tst p{
+    margin-top: 2vh;
+}
+
+.contact-tst input{
+    padding: 8px 8px;
+    width:25vw;
+    border-radius: 10px;
+    border: none;
+}
+
+.contact-ttt p{
+    margin-top: 2vh;
+    margin-left: -15vw;
+}
+
+.contact-ttt input{
+    padding: 8px 8px;
+    width:25vw;
+    border-radius: 10px;
+    border: none;
+    margin-left: -15vw;
+}
+
+.send button{
+    display: flex;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    margin-top: 10vh;
+    background-color: #FAEBD7;
+    margin-left: 23vw;
+}
